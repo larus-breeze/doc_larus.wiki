@@ -1,4 +1,6 @@
 # Larus Vario
 
 ## Remarks
-[Preliminary Remarks] (../documentation/Vario/Preliminary.md)
+
+[1. Preliminary Remarks](https://github.com/larus-breeze/doc_larus/blob/master/documentation/Vario/Preliminary-Remarks.md)
+
