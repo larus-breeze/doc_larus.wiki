@@ -1,3 +1,4 @@
 # Larus Vario
 
-## [Preliminary Remarks] (../documentation/Vario/Preliminary.md)
+## Remarks
+[Preliminary Remarks] (../documentation/Vario/Preliminary.md)
